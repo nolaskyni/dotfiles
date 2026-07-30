@@ -1,0 +1,6 @@
+brew "bat"
+brew "fish"
+brew "helix"
+cask "claude"
+cask "claude-code"
+cask "ghostty"
